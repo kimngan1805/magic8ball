@@ -1,0 +1,51 @@
+{
+   "checksum": "e32ec12145cd0e6e6c6866abd8997f80",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13322660161246356",
+            "date_last_used": "0",
+            "guid": "9939cadc-1e6c-4a9a-baa7-9d9ebb2f4be2",
+            "id": "6",
+            "name": "MCStacker for MC 1.12",
+            "show_icon": false,
+            "source": "sync",
+            "type": "url",
+            "url": "https://mcstacker.net/1.12.php",
+            "visit_count": 0
+         } ],
+         "date_added": "13408903690995500",
+         "date_last_used": "0",
+         "date_modified": "13322660161246356",
+         "guid": "0bc5d13f-2cba-5d74-951f-3f233fe6c908",
+         "id": "1",
+         "name": "Favorites bar",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13408903690995500",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "82b081ec-3dd3-529c-8475-ab6c344590dd",
+         "id": "2",
+         "name": "Other favorites",
+         "source": "unknown",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13408903690995500",
+         "date_last_used": "0",
+         "date_modified": "0",
+         "guid": "4cf2e351-0e85-532b-bb37-df045d8f8d0f",
+         "id": "3",
+         "name": "Mobile favorites",
+         "source": "unknown",
+         "type": "folder"
+      }
+   },
+   "sync_metadata": "CkEKHgiIgQISCNo6NtCaAQAAKg4QABgBIAAoBjAAOABAABIAKhhScVlTMVJSSTM1RkRiSzNNY0xYMW53PT1IA6AGDBKsAQgGEqcBChxxR0F1d0lkT0VsNnIrWU9EcHcrRDF3VmE2SFE9EiQ5OTM5Y2FkYy0xZTZjLTRhOWEtYmFhNy05ZDllYmIyZjRiZTIYACAAKAAwoJucjakxOMf03IXsMEDH9NyF7DBKHFNKZ3ZTVFhKQjVidlpCblhoMXE4dVpUYXUyOD1aHiIcZndOM05peGdJd3Y1YklhdDdiQUtvQkVTdy9vPWWv5o21wj4CYAUSjgEIARKJAQoceXhKLzZmdmtlY3I3a3A1RVF6QjR0V0xwZGJFPRIkMThjOWQ5NDAtYjYwYS01ZDQ2LThjNDYtNDU5Y2I0ODU0Y2QzGAAgACgAMNiKj8zbMDjajI/M2zBA2oyPzNswShxhUkNXTGdoRjliNUlucUtJRHZ1Si9qdlFrRmM9WgBlAAAAAMI+AmAAEo4BCAISiQEKHFljU1RvbnZFU1B3cUNzNEwyY3JWaHY2OEw5OD0SJGM4NTJjNzliLTMwZjctNWQyNS1hOTFiLWQ1MGRhZWE2MTFlORgAIAAoADDYio/M2zA4+oyPzNswQPqMj8zbMEocb1BWa2h3QlJiVjY1S0NXUjIrSU9OSFdvT3U4PVoAZQAAAADCPgJgABKOAQgDEokBChxuamdEdTg4ZUNydlhwODZwRDdmSEdjcUZwODg9EiRjZmQ5NzllZS0xNjVhLTVkOTEtOTMzOC02OTlmZjQzNTljZjUYACAAKAAw2IqPzNswOMiNj8zbMEDIjY/M2zBKHHl6TkIwMWNuNTRBN2NSVTB1VCsvUGdtVHRVbz1aAGUAAAAAwj4CYAAwADgA",
+   "version": 1
+}
